@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Linux Clipboard History</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Área de arraste da janela (Drag Handle) -->
+  <div class="drag-handle">
+    <div class="drag-bar"></div>
+  </div>
+  
+  <!-- Botão Fechar -->
+  <button id="close-btn">✕</button>
+  
+  <!-- Abas -->
+  <div class="tabs">
+    <button class="tab" data-tab="favorites" title="Favoritos">❤️</button>
+    <button class="tab" data-tab="emojis" title="Emojis">🙂</button>
+    <button class="tab" data-tab="gifs" title="GIFs">GIF</button>
+    <button class="tab" data-tab="kaomoji" title="Kaomoji">;-)</button>
+    <button class="tab" data-tab="symbols" title="Símbolos">Ω</button>
+    <button class="tab active" data-tab="clipboard" title="Histórico">📋</button>
+  </div>
+
+  <!-- Cabeçalho -->
+  <div class="header">
+    <h2 id="tab-title">Clipboard</h2>
+    <button id="clear-btn">Limpar tudo</button>
+  </div>
+
+  <!-- Conteúdo Dinâmico -->
+  <div id="content" class="content custom-scrollbar"></div>
+
+  <!-- Script do Frontend -->
+  <script src="renderer.js"></script>
+</body>
+</html>

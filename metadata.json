@@ -1,0 +1,5 @@
+{
+  "name": "Linux Clipboard History",
+  "description": "A Python-based clipboard history manager for Linux Mint, mimicking Windows Clipboard History.",
+  "requestFramePermissions": []
+}

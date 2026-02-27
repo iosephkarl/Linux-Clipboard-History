@@ -1,0 +1,25 @@
+{
+  "name": "linux-clipboard-history",
+  "version": "1.0.0",
+  "description": "Clipboard History Manager for Linux Mint",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --linux deb"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.linux.clipboardhistory",
+    "linux": {
+      "target": "deb",
+      "category": "Utility"
+    }
+  }
+}
